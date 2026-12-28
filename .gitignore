@@ -15,6 +15,7 @@ other/images/wallpapers/images/*/*.jpeg
 !other/images/wallpapers/images/*/output.heic
 
 # .config dirs
+.config/ardia
 .config/bun
 .config/configstore
 .config/fontforge
@@ -84,3 +85,4 @@ Library/Application Support/iTerm2/*
 .claude/*
 !.claude/skills
 !.claude/settings.json
+devcontainer
