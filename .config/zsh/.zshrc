@@ -97,6 +97,10 @@ if [[ -s "$XDG_CONFIG_HOME/rust/.cargo/env" ]]; then
     source "$XDG_CONFIG_HOME/rust/.cargo/env"
 fi
 
+# pnpm global binaries (`pnpm add -g` refuses to run if this isn't on PATH)
+export PNPM_HOME="$HOME/Library/pnpm"
+path=("$PNPM_HOME/bin" $path)
+
 source $HOMEBREW_PREFIX/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 
 # Zoxide

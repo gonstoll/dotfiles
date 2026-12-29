@@ -43,7 +43,7 @@ return {
             cli = {
                 mux = {
                     enabled = true,
-                    backend = vim.env.REX_SESSION and "rex" or "tmux",
+                    backend = vim.env.REX_BLOCK and "rex" or "tmux",
                     -- Only tmux reads this: Rex always starts agents in their own tab
                     create = "terminal",
                 },
